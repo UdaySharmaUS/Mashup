@@ -13,6 +13,7 @@ from moviepy.editor import VideoFileClip, concatenate_audioclips
 from pytube import YouTube
 from pytube.exceptions import PytubeError
 
+# hello world this is the first commit i am doing
 
 def download_videos_and_convert_into_audio(singer, n):
     # Search for music videos related to the singer
@@ -63,6 +64,7 @@ def cut_first_y_sec(singer, n, y):
     concat = concatenate_audioclips(clips)
     concat.write_audiofile("concat.mp3")
     print("Processing done")
+    print("This is the part of the first commit, only for the learning purposes")
 
 
 def zipit(file):
